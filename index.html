@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily To-Do</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-shape shape-one"></div>
+  <div class="background-shape shape-two"></div>
+
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">Daily Planner</p>
+      <h1>To-Do Manager</h1>
+      <p class="subtitle">Track what is pending, complete what matters, and stay on top of your day.</p>
+    </header>
+
+    <section class="add-task-panel" aria-label="Add a task">
+      <form id="task-form" class="task-form">
+        <label for="task-input">Add a new task</label>
+        <div class="form-row">
+          <input id="task-input" name="task" type="text" placeholder="Example: Submit project report" required />
+          <button type="submit">Add Task</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="board" aria-label="Task lists">
+      <article class="task-card all-card">
+        <h2>All Tasks</h2>
+        <p class="card-note">Union of Pending and Completed tasks</p>
+        <ul id="all-list" class="task-list"></ul>
+        <p id="all-empty" class="empty-state">No tasks yet.</p>
+      </article>
+
+      <article class="task-card pending-card">
+        <h2>Pending Tasks</h2>
+        <ul id="pending-list" class="task-list"></ul>
+        <p id="pending-empty" class="empty-state">No pending tasks.</p>
+      </article>
+
+      <article class="task-card completed-card">
+        <h2>Completed Tasks</h2>
+        <ul id="completed-list" class="task-list"></ul>
+        <p id="completed-empty" class="empty-state">No completed tasks yet.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
